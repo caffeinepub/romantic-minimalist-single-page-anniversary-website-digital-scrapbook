@@ -1,11 +1,12 @@
 {
   "schemaVersion": "1.0.0",
-  "projectStateVersion": 5,
+  "projectStateVersion": 7,
   "summary": "Single-page romantic minimalist anniversary website with a permanent elegant Valentine’s Day theme (soft pink/red palette accents), digital scrapbook layout, sections (hero, timeline, deep connection, gallery), subtle animations, smooth scrolling, plus a dedicated small Valentine message section addressing her as “Bee 🐝”, and a footer countdown timer.",
   "architectural_notes": [
     "Typography: Playfair Display (or similar elegant serif) for headings; clean sans-serif for body text",
     "Single-page layout styled as a digital scrapbook",
-    "Update palette to an elegant Valentine theme with soft pink/red accents (replacing the prior cream/burgundy/rose palette as primary styling direction)"
+    "Update palette to an elegant Valentine theme with soft pink/red accents (replacing the prior cream/burgundy/rose palette as primary styling direction)",
+    "Support replacing section placeholders with user-uploaded static images; Deep Connection uses a single primary image and Gallery displays 7 images in the Masonry grid"
   ],
   "known_issues": [],
   "isFixRequest": false,
@@ -97,6 +98,14 @@
         "REQ-11"
       ],
       "version": 1
+    },
+    {
+      "id": "feature-add-the-user-provided-image-file-img-20260212-141340-png-to-the-frontend-static-assets-and-replace-the-current-deep-connection-section-photo-placeholder-so-it-displays-this-uploaded-image-instead-of-the-polaroid-frame-placeholder-image-while-keeping-the-existing-framed-polaroid-scrapbook-styling-and-caption-a-moment-frozen-in-time",
+      "title": "Add the user-provided image file \"IMG_20260212_141340.png\" to the frontend static assets and replace the current Deep Connection section photo placeholder so it displays this uploaded image (instead of the polaroid-frame placeholder image), while keeping the existing framed/polaroid scrapbook styling and caption \"A moment frozen in time\".",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
     }
   ],
   "new_feature_requests": [
@@ -151,6 +160,12 @@
     {
       "id": "AR-9",
       "summary": "Add a dedicated small Valentine message section with a sweet one- or two-line message that calls her “Bee 🐝”",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Integrate user-provided photos: place first uploaded image into Deep Connection section photo slot, and add 7 user-provided images into the Masonry Gallery section",
       "reqIds": [],
       "status": "pending"
     }

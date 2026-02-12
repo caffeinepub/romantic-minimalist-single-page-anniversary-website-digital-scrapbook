@@ -7,14 +7,14 @@ export default function DeepConnectionSection() {
         </h2>
         
         <div className="grid md:grid-cols-2 gap-12 items-center">
-          {/* Photo placeholder with frame */}
+          {/* Photo with frame */}
           <div className="relative">
             <div className="relative bg-white p-4 rounded-lg shadow-scrapbook border border-dusty-rose/20">
               <div className="aspect-[3/4] bg-gradient-to-br from-dusty-rose/20 to-burgundy/10 rounded flex items-center justify-center overflow-hidden">
                 <img
-                  src="/assets/generated/polaroid-frame.dim_900x1200.png"
+                  src="/assets/IMG_20260212_141340.png"
                   alt="Our photo"
-                  className="w-full h-full object-cover opacity-40"
+                  className="w-full h-full object-cover"
                 />
               </div>
               <p className="font-serif text-center text-burgundy mt-3 text-sm italic">

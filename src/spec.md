@@ -1,11 +1,11 @@
 # Specification
 
 ## Summary
-**Goal:** Apply a permanent, elegant Valentine’s Day theme (soft pink/red accents) across the single-page scrapbook site, add a dedicated “Bee 🐝” Valentine message section, and align the floating hearts effect with the updated theme tokens.
+**Goal:** Replace the Deep Connection section’s placeholder photo with the user-uploaded image while keeping the existing framed/scrapbook styling and caption.
 
 **Planned changes:**
-- Update global design tokens (CSS variables/Tailwind tokens) so site-wide accent colors shift to soft pink/red while keeping the minimalist scrapbook look (cream background, elegant typography) consistent across all existing sections.
-- Add a new standalone Valentine message section component with a short one- to two-line message that includes the exact text “Bee 🐝”, and insert it into the main page flow near the top (e.g., between Hero and Timeline) via `frontend/src/App.tsx`.
-- Update the floating hearts effect to derive heart colors from the site theme tokens (no hard-coded fill color) while keeping the animation subtle and respecting reduced-motion behavior.
+- Add `IMG_20260212_141340.png` to the frontend’s publicly served static assets and reference it via a stable URL path.
+- Update `DeepConnectionSection` to use `IMG_20260212_141340.png` as the displayed photo content instead of the current polaroid-frame placeholder image.
+- Preserve the existing responsive framed/polaroid scrapbook look and keep the caption text “A moment frozen in time” beneath the image.
 
-**User-visible outcome:** The site displays a cohesive, permanent Valentine-themed pink/red palette, includes a new sweet “Bee 🐝” message section near the top of the page, and shows subtle floating hearts colored to match the updated theme.
+**User-visible outcome:** The Deep Connection section displays the uploaded photo in the existing framed/scrapbook style with the same caption, instead of the placeholder image.

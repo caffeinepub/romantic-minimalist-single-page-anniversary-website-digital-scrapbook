@@ -1,57 +1,27 @@
 {
   "kind": "implementation_plan",
   "version": "1.0",
-  "title": "Permanent elegant Valentine palette update + Bee message section + token-based hearts",
+  "title": "Replace Deep Connection placeholder with uploaded photo asset",
   "requirements": [
     {
-      "id": "REQ-9",
-      "summary": "Shift site-wide accent colors to a soft pink/red Valentine palette while keeping the minimalist scrapbook look and applying changes via existing design tokens.",
+      "id": "REQ-12",
+      "summary": "Add the uploaded image to public static assets and display it in DeepConnectionSection while preserving the existing framed/polaroid scrapbook styling and caption.",
       "acceptanceCriteria": [
-        "Primary/accent UI colors across the site render as soft pink/red rather than the current dusty-rose/burgundy-heavy accents, while maintaining a tasteful, elegant appearance.",
-        "No existing section content is removed; layout remains single-page with the same section order unless explicitly changed by other requirements.",
-        "Color changes are implemented via the existing design-token approach (CSS variables/Tailwind tokens) so they apply consistently site-wide."
+        "The file \"IMG_20260212_141340.png\" exists in the frontend’s publicly served static assets and is referenced by a stable URL path.",
+        "In \"DeepConnectionSection\", the displayed photo uses \"IMG_20260212_141340.png\" as the main image content instead of \"/assets/generated/polaroid-frame.dim_900x1200.png\".",
+        "The photo area remains responsive and maintains the existing framed/scrapbook look (rounded container, border/shadow), and the caption text \"A moment frozen in time\" still renders beneath the image.",
+        "No backend changes are introduced."
       ],
       "file_operations": [
         {
-          "path": "frontend/src/index.css",
-          "operation": "modify",
-          "description": "Update existing CSS variable theme tokens (e.g., --dusty-rose / --accent / --secondary / related border/ring tokens) to a softer pink/red Valentine palette while preserving the cream background and typography; keep the token-driven approach so existing Tailwind color mappings apply site-wide."
-        }
-      ]
-    },
-    {
-      "id": "REQ-10",
-      "summary": "Add a dedicated Valentine message section that includes a sweet 1–2 line message addressing “Bee 🐝”, and compose it into the single-page flow near the top.",
-      "acceptanceCriteria": [
-        "A new section is visible on the page as its own block (not embedded inside the hero), with a short Valentine’s message that includes the exact text “Bee 🐝”.",
-        "The new section visually matches the site’s elegant scrapbook style (typography, spacing, subtle borders/shadows) and uses the updated Valentine palette.",
-        "The new section is composed into the page in frontend/src/App.tsx in a sensible position near the top (e.g., between the Hero and Timeline) without breaking existing sections."
-      ],
-      "file_operations": [
-        {
-          "path": "frontend/src/components/sections/ValentineMessageSection.tsx",
+          "path": "frontend/public/assets/IMG_20260212_141340.png",
           "operation": "create",
-          "description": "Create a new standalone section component rendering a short Valentine’s message that includes the exact text “Bee 🐝”, styled to match the existing scrapbook aesthetic (serif heading, subtle card/border/shadow, token-based pink/red accents)."
+          "description": "Add the user-provided image file to publicly served static assets so it is accessible via a stable URL path (e.g., under /assets/)."
         },
         {
-          "path": "frontend/src/App.tsx",
+          "path": "frontend/src/components/sections/DeepConnectionSection.tsx",
           "operation": "modify",
-          "description": "Import and render the new ValentineMessageSection as its own block in the main page flow, placing it near the top (e.g., between HeroSection and TimelineSection) while keeping the existing single-page section order otherwise intact."
-        }
-      ]
-    },
-    {
-      "id": "REQ-11",
-      "summary": "Make floating hearts derive their color from theme tokens (soft pink/red) instead of hard-coded fill values, keeping the effect subtle and reduced-motion friendly.",
-      "acceptanceCriteria": [
-        "Floating hearts render in a soft pink/red consistent with the updated theme without relying on a fixed inline OKLCH value in the component.",
-        "The animation remains subtle (low opacity) and still respects reduced-motion preferences as currently implemented."
-      ],
-      "file_operations": [
-        {
-          "path": "frontend/src/components/effects/FloatingHearts.tsx",
-          "operation": "modify",
-          "description": "Remove the hard-coded heart fill color and instead apply token-driven coloring (e.g., use a Tailwind token color like accent/secondary and have the SVG/path inherit via currentColor), keeping opacity low for a subtle look and preserving existing reduced-motion behavior."
+          "description": "Update the Deep Connection photo area to use /assets/IMG_20260212_141340.png as the primary displayed image while keeping the existing scrapbook frame styling (rounded container, border/shadow, responsive aspect ratio) and preserving the caption text \"A moment frozen in time\"; keep narrative paragraphs unchanged."
         }
       ]
     }
