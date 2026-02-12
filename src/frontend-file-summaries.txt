@@ -1,0 +1,14 @@
+{
+  "frontend/src/App.tsx": "Main application component that composes all sections (Hero, Valentine Message, Timeline, Deep Connection, Gallery, Footer) with floating hearts effect overlay for the single-page anniversary website.",
+  "frontend/src/components/sections/HeroSection.tsx": "Hero section component displaying the main heading \"It Was Always You\" with romantic subtext about the 12th grade journey, featuring paper texture background overlay.",
+  "frontend/src/components/sections/TimelineSection.tsx": "Vertical timeline component titled \"Our Moments\" displaying six milestone dates with alternating left/right card layout and center dots connected by a vertical line.",
+  "frontend/src/components/sections/DeepConnectionSection.tsx": "Two-column section with photo placeholder frame on one side and soulmate narrative text on the other, featuring soft dusty rose background tint.",
+  "frontend/src/components/sections/GallerySection.tsx": "Masonry-style photo gallery using CSS columns with responsive layout, displaying polaroid-framed placeholder images with scrapbook styling.",
+  "frontend/src/components/sections/FooterCountdownSection.tsx": "Footer component with live countdown timer to next big date, displaying days/hours/minutes/seconds in grid layout with Caffeine.ai attribution and dynamic year.",
+  "frontend/src/components/effects/FloatingHearts.tsx": "Decorative floating hearts animation overlay using theme token colors (valentine-rose) with subtle opacity, respecting prefers-reduced-motion accessibility preferences.",
+  "frontend/src/config/anniversary.ts": "Configuration file containing the target date constant for the countdown timer (NEXT_BIG_DATE), easily editable for future dates.",
+  "frontend/src/index.css": "Global styles with elegant Valentine color palette (cream/pink/rose/red) in OKLCH, Playfair Display serif and Inter sans-serif fonts, smooth scrolling, floating hearts animation, and scrapbook shadow utilities.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with Valentine color palette tokens (valentine-pink, valentine-rose, valentine-red), custom font families (Playfair Display, Inter), scrapbook shadow utilities, and floating hearts animation keyframes.",
+  "frontend/index.html": "HTML entry point with updated title and Google Fonts preconnect links for Playfair Display and Inter font families.",
+  "frontend/src/components/sections/ValentineMessageSection.tsx": "Dedicated Valentine's Day message section displaying a sweet two-line message addressing \"Bee 🐝\" with decorative emoji hearts and elegant scrapbook styling."
+}

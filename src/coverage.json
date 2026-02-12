@@ -1,0 +1,66 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-12T20:26:36.043Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 3,
+    "implemented": 3,
+    "items": [
+      {
+        "id": "REQ-10",
+        "summary": "Add a dedicated small Valentine message section (its own section component) containing a sweet one- to two-line Valentine’s Day message that addresses her as “Bee 🐝”, and render it in the main page flow.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/sections/ValentineMessageSection.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/sections/ValentineMessageSection.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-11",
+        "summary": "Update the floating hearts effect to match the new Valentine palette by avoiding hard-coded heart fill colors and instead deriving the heart color from the site’s theme tokens (soft pink/red), while keeping the effect subtle.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/effects/FloatingHearts.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/effects/FloatingHearts.tsx"
+        ]
+      },
+      {
+        "id": "REQ-9",
+        "summary": "Update the site’s styling to a permanent, elegant Valentine’s Day theme by shifting accent colors toward soft pink/red while keeping the overall minimalist scrapbook look (cream background, elegant typography) consistent across all existing sections.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/index.css"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/App.tsx",
+    "frontend/src/components/effects/FloatingHearts.tsx",
+    "frontend/src/components/sections/ValentineMessageSection.tsx",
+    "frontend/src/index.css",
+    "frontend/tailwind.config.js",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

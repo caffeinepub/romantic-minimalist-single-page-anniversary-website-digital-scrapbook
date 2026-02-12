@@ -1,0 +1,60 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-site-s-styling-to-a-permanent-elegant-valentine-s-day-theme-by-shifting-accent-colors-toward-soft-pink-red-while-keeping-the-overall-minimalist-scrapbook-look-cream-background-elegant-typography-consistent-across-all-existing-sections",
+      "featureTitle": "Update the site’s styling to a permanent, elegant Valentine’s Day theme by shifting accent colors toward soft pink/red while keeping the overall minimalist scrapbook look (cream background, elegant typography) consistent across all existing sections.",
+      "files": [
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-dedicated-small-valentine-message-section-its-own-section-component-containing-a-sweet-one-to-two-line-valentine-s-day-message-that-addresses-her-as-bee-and-render-it-in-the-main-page-flow",
+      "featureTitle": "Add a dedicated small Valentine message section (its own section component) containing a sweet one- to two-line Valentine’s Day message that addresses her as “Bee 🐝”, and render it in the main page flow.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/sections/ValentineMessageSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-floating-hearts-effect-to-match-the-new-valentine-palette-by-avoiding-hard-coded-heart-fill-colors-and-instead-deriving-the-heart-color-from-the-site-s-theme-tokens-soft-pink-red-while-keeping-the-effect-subtle",
+      "featureTitle": "Update the floating hearts effect to match the new Valentine palette by avoiding hard-coded heart fill colors and instead deriving the heart color from the site’s theme tokens (soft pink/red), while keeping the effect subtle.",
+      "files": [
+        "frontend/src/components/effects/FloatingHearts.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

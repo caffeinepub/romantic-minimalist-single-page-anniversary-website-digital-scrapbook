@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Minimal Motoko actor with no logic.",
+  "feature_evidence.json": "Report mapping Valentine-related features to files, components, and tests.",
+  "frontend-file-summaries.txt": "Prewritten summaries describing purpose of each frontend file and component.",
+  "frontend/index.css": "Global Tailwind-based theme variables and base styles for the Valentine palette.",
+  "frontend/index.html": "HTML entry point loading the React app and font preconnects.",
+  "frontend/src/App.tsx": "Main app composing all page sections with floating hearts overlay.",
+  "frontend/src/components/effects/FloatingHearts.tsx": "Floating hearts animation component generating randomized heart elements.",
+  "frontend/src/components/sections/DeepConnectionSection.tsx": "Section with framed photo placeholder and narrative soulmate text.",
+  "frontend/src/components/sections/FooterCountdownSection.tsx": "Footer with live countdown timer and attribution link.",
+  "frontend/src/components/sections/GallerySection.tsx": "Masonry-style photo gallery using polaroid-style placeholders.",
+  "frontend/src/components/sections/HeroSection.tsx": "Hero banner with large title and romantic intro text over a paper texture.",
+  "frontend/src/components/sections/TimelineSection.tsx": "Vertical alternating timeline showing milestone dates and descriptions.",
+  "frontend/src/components/sections/ValentineMessageSection.tsx": "Standalone Valentine message block addressed to Bee with decorative hearts.",
+  "frontend/src/config/anniversary.ts": "Defines NEXT_BIG_DATE constant for the countdown timer.",
+  "frontend/src/hooks/useActor.ts": "Provides a React hook that creates and caches an authenticated or anonymous backend actor and invalidates dependent queries when the identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Implements an Internet Identity React context and provider, handling authentication, identity loading, login state, and exposing login/clear actions.",
+  "frontend/src/index.css": "Defines global styles, Tailwind layers, a Valentine-themed color palette, typography utilities, and motion/scroll behavior.",
+  "frontend/src/main.tsx": "Bootstraps the React app, wrapping it with React Query and the Internet Identity provider.",
+  "frontend/tailwind.config.js": "Configures Tailwind with custom colors, fonts, animations, and utilities based on the Valentine palette.",
+  "project_state.json": "Stores project metadata, feature definitions, and architectural notes for the anniversary website."
+}

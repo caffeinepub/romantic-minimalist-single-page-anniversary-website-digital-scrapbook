@@ -1,2 +1,3 @@
-# romantic-minimalist-single-page-anniversary-website-digital-scrapbook
-Exported from Caffeine project: Romantic minimalist single-page anniversary website (digital scrapbook)
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

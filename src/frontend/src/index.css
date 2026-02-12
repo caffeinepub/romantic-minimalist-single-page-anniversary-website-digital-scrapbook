@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.625rem;
+        
+        /* Elegant Valentine palette - soft cream, romantic pink/red tones */
+        --cream: 0.97 0.015 60;
+        --cream-light: 0.985 0.01 60;
+        --burgundy: 0.35 0.15 15;
+        --valentine-pink: 0.80 0.15 10;
+        --valentine-rose: 0.70 0.18 5;
+        --valentine-red: 0.55 0.20 15;
+        
+        /* Base tokens using the Valentine palette */
+        --background: 0.97 0.015 60;
+        --foreground: 0.35 0.15 15;
+        --card: 1 0 0;
+        --card-foreground: 0.35 0.15 15;
+        --popover: 1 0 0;
+        --popover-foreground: 0.35 0.15 15;
+        --primary: 0.55 0.20 15;
+        --primary-foreground: 0.97 0.015 60;
+        --secondary: 0.70 0.18 5;
+        --secondary-foreground: 0.97 0.015 60;
+        --muted: 0.95 0.01 60;
+        --muted-foreground: 0.55 0.08 15;
+        --accent: 0.80 0.15 10;
+        --accent-foreground: 0.35 0.15 15;
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        --border: 0.85 0.08 10;
+        --input: 0.85 0.08 10;
+        --ring: 0.70 0.18 5;
+        --chart-1: 0.80 0.15 10;
+        --chart-2: 0.55 0.20 15;
+        --chart-3: 0.70 0.18 5;
+        --chart-4: 0.65 0.12 8;
+        --chart-5: 0.60 0.16 12;
+    }
+
+    .dark {
+        --background: 0.25 0.08 15;
+        --foreground: 0.97 0.015 60;
+        --card: 0.30 0.10 15;
+        --card-foreground: 0.97 0.015 60;
+        --popover: 0.30 0.10 15;
+        --popover-foreground: 0.97 0.015 60;
+        --primary: 0.70 0.18 5;
+        --primary-foreground: 0.25 0.08 15;
+        --secondary: 0.50 0.16 10;
+        --secondary-foreground: 0.97 0.015 60;
+        --muted: 0.35 0.10 15;
+        --muted-foreground: 0.70 0.08 15;
+        --accent: 0.55 0.16 8;
+        --accent-foreground: 0.97 0.015 60;
+        --destructive: 0.704 0.191 22.216;
+        --destructive-foreground: 0.97 0.015 60;
+        --border: 0.40 0.10 15;
+        --input: 0.40 0.10 15;
+        --ring: 0.70 0.18 5;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+    
+    /* Smooth scrolling for in-page navigation */
+    html {
+        scroll-behavior: smooth;
+    }
+    
+    /* Respect reduced motion preferences */
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+        
+        * {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+        }
+    }
+}
+
+@layer utilities {
+    /* Typography utilities */
+    .font-serif {
+        font-family: 'Playfair Display', Georgia, serif;
+    }
+    
+    .font-sans {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+    
+    /* Custom color utilities */
+    .bg-cream {
+        background-color: oklch(var(--cream));
+    }
+    
+    .bg-cream-light {
+        background-color: oklch(var(--cream-light));
+    }
+    
+    .bg-burgundy {
+        background-color: oklch(var(--burgundy));
+    }
+    
+    .bg-valentine-pink {
+        background-color: oklch(var(--valentine-pink));
+    }
+    
+    .bg-valentine-rose {
+        background-color: oklch(var(--valentine-rose));
+    }
+    
+    .bg-valentine-red {
+        background-color: oklch(var(--valentine-red));
+    }
+    
+    .text-cream {
+        color: oklch(var(--cream));
+    }
+    
+    .text-burgundy {
+        color: oklch(var(--burgundy));
+    }
+    
+    .text-valentine-pink {
+        color: oklch(var(--valentine-pink));
+    }
+    
+    .text-valentine-rose {
+        color: oklch(var(--valentine-rose));
+    }
+    
+    .text-valentine-red {
+        color: oklch(var(--valentine-red));
+    }
+    
+    .border-valentine-pink {
+        border-color: oklch(var(--valentine-pink));
+    }
+    
+    .border-valentine-rose {
+        border-color: oklch(var(--valentine-rose));
+    }
+    
+    .fill-valentine-rose {
+        fill: oklch(var(--valentine-rose));
+    }
+    
+    /* Scrapbook-style shadows */
+    .shadow-scrapbook {
+        box-shadow: 
+            0 2px 4px rgba(0, 0, 0, 0.05),
+            0 4px 8px rgba(0, 0, 0, 0.03),
+            0 1px 0 rgba(255, 255, 255, 0.5) inset;
+    }
+    
+    .shadow-scrapbook-hover {
+        box-shadow: 
+            0 4px 8px rgba(0, 0, 0, 0.08),
+            0 8px 16px rgba(0, 0, 0, 0.05),
+            0 1px 0 rgba(255, 255, 255, 0.5) inset;
+    }
+}
+
+/* Floating hearts animation */
+@keyframes float-up {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.3;
+    }
+    50% {
+        opacity: 0.2;
+    }
+    90% {
+        opacity: 0.1;
+    }
+    100% {
+        transform: translateY(-100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.animate-float-up {
+    animation: float-up linear infinite;
+}
+
+/* Respect reduced motion for floating hearts */
+@media (prefers-reduced-motion: reduce) {
+    .animate-float-up {
+        animation: none;
+        opacity: 0 !important;
+    }
+}

@@ -1,0 +1,93 @@
+{
+  "kind": "build_request",
+  "title": "Add permanent elegant Valentine’s theme (pink/red accents) and a Bee message section",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "text": "Update the site’s styling to a permanent, elegant Valentine’s Day theme by shifting accent colors toward soft pink/red while keeping the overall minimalist scrapbook look (cream background, elegant typography) consistent across all existing sections.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1",
+          "msg-user-2"
+        ],
+        "quotes": [
+          "now also add a happy valentine's day theme",
+          "permanent update but keep it elagent and also add a cute one oru two liner message and i call her bee 🐝",
+          "3.pink/red"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Primary/accent UI colors across the site render as soft pink/red rather than the current dusty-rose/burgundy-heavy accents, while maintaining a tasteful, elegant appearance.",
+        "No existing section content is removed; layout remains single-page with the same section order unless explicitly changed by other requirements.",
+        "Color changes are implemented via the existing design-token approach (CSS variables/Tailwind tokens) so they apply consistently site-wide."
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Add a dedicated small Valentine message section (its own section component) containing a sweet one- to two-line Valentine’s Day message that addresses her as “Bee 🐝”, and render it in the main page flow.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-2"
+        ],
+        "quotes": [
+          "1. own small section",
+          "2. this is fine",
+          "i call her bee 🐝"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A new section is visible on the page as its own block (not embedded inside the hero), with a short Valentine’s message that includes the exact text “Bee 🐝”.",
+        "The new section visually matches the site’s elegant scrapbook style (typography, spacing, subtle borders/shadows) and uses the updated Valentine palette.",
+        "The new section is composed into the page in frontend/src/App.tsx in a sensible position near the top (e.g., between the Hero and Timeline) without breaking existing sections."
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Update the floating hearts effect to match the new Valentine palette by avoiding hard-coded heart fill colors and instead deriving the heart color from the site’s theme tokens (soft pink/red), while keeping the effect subtle.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1",
+          "msg-user-2"
+        ],
+        "quotes": [
+          "now also add a happy valentine's day theme",
+          "permanent update but keep it elagent"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Floating hearts render in a soft pink/red consistent with the updated theme without relying on a fixed inline OKLCH value in the component.",
+        "The animation remains subtle (low opacity) and still respects reduced-motion preferences as currently implemented."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files under frontend/src/components/ui or any frontend immutablePaths listed in SYSTEM_CONTEXT.",
+    "Do not add a theme toggle; the Valentine theme must be a permanent styling update.",
+    "Do not route any static assets through the backend."
+  ],
+  "nonGoals": [
+    "Adding or changing backend (Motoko) functionality.",
+    "Adding authentication changes or any new Internet Identity flows.",
+    "Replacing gallery placeholders with real photos (not requested in this change)."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [
+      "Prefer an elegant, minimalist Valentine’s Day aesthetic with soft pink/red accents (permanent update)."
+    ],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}
